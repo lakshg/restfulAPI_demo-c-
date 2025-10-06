@@ -1,0 +1,87 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="fd2e2c7c-9843-4720-a44c-44432442887e" name="Nandan@LAPTOP-C59JJODQ 2025-10-06 15:53:15" runUser="LAPTOP-C59JJODQ\Nandan" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2025-10-06T15:53:15.8334958+05:30" queuing="2025-10-06T15:53:15.8334962+05:30" start="2025-10-06T15:53:12.1718013+05:30" finish="2025-10-06T15:53:22.4876928+05:30" />
+  <TestSettings name="default" id="8c7539f4-3267-49f3-ade6-e80062aef57c">
+    <Deployment runDeploymentRoot="Nandan_LAPTOP-C59JJODQ_2025-10-06_15_53_15" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="ebf3d527-10c1-4840-8c89-82a6d361f61e" testId="6debc7d7-10e9-03ca-1b6e-1a7020c585fe" testName="list_should_return_some_items" computerName="LAPTOP-C59JJODQ" duration="00:00:00.5867270" startTime="2025-10-06T15:53:19.5081218+05:30" endTime="2025-10-06T15:53:20.0948472+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ebf3d527-10c1-4840-8c89-82a6d361f61e" />
+    <UnitTestResult executionId="7888cc55-ec28-459a-abd9-30fa95c3de1e" testId="803e3e98-02fc-ed1b-6bcf-5c6759d50b7f" testName="should_accept_when_missing_name_field" computerName="LAPTOP-C59JJODQ" duration="00:00:00.6337250" startTime="2025-10-06T15:53:15.7627846+05:30" endTime="2025-10-06T15:53:16.3965095+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7888cc55-ec28-459a-abd9-30fa95c3de1e" />
+    <UnitTestResult executionId="7104afa8-17df-4e0e-ae13-772fb7049006" testId="84825091-e3d6-1a29-167b-1c992fbed263" testName="empty_patch_returns_404" computerName="LAPTOP-C59JJODQ" duration="00:00:01.2716980" startTime="2025-10-06T15:53:20.0962019+05:30" endTime="2025-10-06T15:53:21.3678991+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7104afa8-17df-4e0e-ae13-772fb7049006" />
+    <UnitTestResult executionId="b7163180-100b-4d82-963c-96e4e16208b2" testId="c4c8d33e-9843-9051-6168-9a6a32ff48fa" testName="full_put_should_replace_fields" computerName="LAPTOP-C59JJODQ" duration="00:00:01.0243620" startTime="2025-10-06T15:53:21.3679659+05:30" endTime="2025-10-06T15:53:22.3923277+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b7163180-100b-4d82-963c-96e4e16208b2" />
+    <UnitTestResult executionId="00145eac-a66b-4e11-a3d9-86fa2acfea64" testId="c3561d48-c92e-c13b-15bf-db64302c3d76" testName="deleting_nonexistent_should_be_404" computerName="LAPTOP-C59JJODQ" duration="00:00:00.6460190" startTime="2025-10-06T15:53:18.2825047+05:30" endTime="2025-10-06T15:53:18.9285226+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="00145eac-a66b-4e11-a3d9-86fa2acfea64" />
+    <UnitTestResult executionId="06007dfa-24b4-4128-b782-b670ff1203dc" testId="27747695-4f81-02aa-f115-a748a3e7e074" testName="should_accept_empty_body_with_200" computerName="LAPTOP-C59JJODQ" duration="00:00:01.2312710" startTime="2025-10-06T15:53:14.5314349+05:30" endTime="2025-10-06T15:53:15.7627054+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="06007dfa-24b4-4128-b782-b670ff1203dc" />
+    <UnitTestResult executionId="b8b1e53a-a49f-4a12-8f6f-d94902f99969" testId="9a8f8e9c-ba74-15d6-5990-8adf1f250700" testName="delete_then_get_should_fail_with_404" computerName="LAPTOP-C59JJODQ" duration="00:00:01.2956580" startTime="2025-10-06T15:53:16.9868085+05:30" endTime="2025-10-06T15:53:18.2824664+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b8b1e53a-a49f-4a12-8f6f-d94902f99969" />
+    <UnitTestResult executionId="dce25051-a1f9-4c1d-9768-4de690f4286d" testId="4c5d66b7-274b-91de-5ea6-d76de818b0c3" testName="invalid_id_should_yield_404" computerName="LAPTOP-C59JJODQ" duration="00:00:00.5792620" startTime="2025-10-06T15:53:18.9288032+05:30" endTime="2025-10-06T15:53:19.5080645+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="dce25051-a1f9-4c1d-9768-4de690f4286d" />
+    <UnitTestResult executionId="c71b9903-eda1-4554-a7d1-f2b376d50e8f" testId="61f13bce-0a57-2506-84e2-c269e970cb8f" testName="should_create_with_name_and_data" computerName="LAPTOP-C59JJODQ" duration="00:00:00.5900560" startTime="2025-10-06T15:53:16.3965524+05:30" endTime="2025-10-06T15:53:16.9866081+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c71b9903-eda1-4554-a7d1-f2b376d50e8f" />
+    <UnitTestResult executionId="714099df-3886-46f5-9910-6ae028ce92eb" testId="9713422a-f8f4-683c-02ef-01dde6014230" testName="list_endpoint_should_be_up" computerName="LAPTOP-C59JJODQ" duration="00:00:00.8902710" startTime="2025-10-06T15:53:13.6371975+05:30" endTime="2025-10-06T15:53:14.5274251+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="714099df-3886-46f5-9910-6ae028ce92eb" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="deleting_nonexistent_should_be_404" storage="c:\users\nandan\downloads\restful-api-dotnet-automation-remixed\tests\zenqa.apitests\bin\debug\net9.0\zenqa.apitests.dll" id="c3561d48-c92e-c13b-15bf-db64302c3d76">
+      <Execution id="00145eac-a66b-4e11-a3d9-86fa2acfea64" />
+      <TestMethod codeBase="C:\Users\Nandan\Downloads\restful-api-dotnet-automation-remixed\tests\ZenQA.ApiTests\bin\Debug\net9.0\ZenQA.ApiTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="ZenQA.Api.Specs.Objects_Delete_Specs" name="deleting_nonexistent_should_be_404" />
+    </UnitTest>
+    <UnitTest name="should_accept_empty_body_with_200" storage="c:\users\nandan\downloads\restful-api-dotnet-automation-remixed\tests\zenqa.apitests\bin\debug\net9.0\zenqa.apitests.dll" id="27747695-4f81-02aa-f115-a748a3e7e074">
+      <Execution id="06007dfa-24b4-4128-b782-b670ff1203dc" />
+      <TestMethod codeBase="C:\Users\Nandan\Downloads\restful-api-dotnet-automation-remixed\tests\ZenQA.ApiTests\bin\Debug\net9.0\ZenQA.ApiTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="ZenQA.Api.Specs.Objects_Create_Specs" name="should_accept_empty_body_with_200" />
+    </UnitTest>
+    <UnitTest name="empty_patch_returns_404" storage="c:\users\nandan\downloads\restful-api-dotnet-automation-remixed\tests\zenqa.apitests\bin\debug\net9.0\zenqa.apitests.dll" id="84825091-e3d6-1a29-167b-1c992fbed263">
+      <Execution id="7104afa8-17df-4e0e-ae13-772fb7049006" />
+      <TestMethod codeBase="C:\Users\Nandan\Downloads\restful-api-dotnet-automation-remixed\tests\ZenQA.ApiTests\bin\Debug\net9.0\ZenQA.ApiTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="ZenQA.Api.Specs.Objects_Update_Specs" name="empty_patch_returns_404" />
+    </UnitTest>
+    <UnitTest name="delete_then_get_should_fail_with_404" storage="c:\users\nandan\downloads\restful-api-dotnet-automation-remixed\tests\zenqa.apitests\bin\debug\net9.0\zenqa.apitests.dll" id="9a8f8e9c-ba74-15d6-5990-8adf1f250700">
+      <Execution id="b8b1e53a-a49f-4a12-8f6f-d94902f99969" />
+      <TestMethod codeBase="C:\Users\Nandan\Downloads\restful-api-dotnet-automation-remixed\tests\ZenQA.ApiTests\bin\Debug\net9.0\ZenQA.ApiTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="ZenQA.Api.Specs.Objects_Delete_Specs" name="delete_then_get_should_fail_with_404" />
+    </UnitTest>
+    <UnitTest name="should_accept_when_missing_name_field" storage="c:\users\nandan\downloads\restful-api-dotnet-automation-remixed\tests\zenqa.apitests\bin\debug\net9.0\zenqa.apitests.dll" id="803e3e98-02fc-ed1b-6bcf-5c6759d50b7f">
+      <Execution id="7888cc55-ec28-459a-abd9-30fa95c3de1e" />
+      <TestMethod codeBase="C:\Users\Nandan\Downloads\restful-api-dotnet-automation-remixed\tests\ZenQA.ApiTests\bin\Debug\net9.0\ZenQA.ApiTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="ZenQA.Api.Specs.Objects_Create_Specs" name="should_accept_when_missing_name_field" />
+    </UnitTest>
+    <UnitTest name="full_put_should_replace_fields" storage="c:\users\nandan\downloads\restful-api-dotnet-automation-remixed\tests\zenqa.apitests\bin\debug\net9.0\zenqa.apitests.dll" id="c4c8d33e-9843-9051-6168-9a6a32ff48fa">
+      <Execution id="b7163180-100b-4d82-963c-96e4e16208b2" />
+      <TestMethod codeBase="C:\Users\Nandan\Downloads\restful-api-dotnet-automation-remixed\tests\ZenQA.ApiTests\bin\Debug\net9.0\ZenQA.ApiTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="ZenQA.Api.Specs.Objects_Update_Specs" name="full_put_should_replace_fields" />
+    </UnitTest>
+    <UnitTest name="list_should_return_some_items" storage="c:\users\nandan\downloads\restful-api-dotnet-automation-remixed\tests\zenqa.apitests\bin\debug\net9.0\zenqa.apitests.dll" id="6debc7d7-10e9-03ca-1b6e-1a7020c585fe">
+      <Execution id="ebf3d527-10c1-4840-8c89-82a6d361f61e" />
+      <TestMethod codeBase="C:\Users\Nandan\Downloads\restful-api-dotnet-automation-remixed\tests\ZenQA.ApiTests\bin\Debug\net9.0\ZenQA.ApiTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="ZenQA.Api.Specs.Objects_Get_Specs" name="list_should_return_some_items" />
+    </UnitTest>
+    <UnitTest name="invalid_id_should_yield_404" storage="c:\users\nandan\downloads\restful-api-dotnet-automation-remixed\tests\zenqa.apitests\bin\debug\net9.0\zenqa.apitests.dll" id="4c5d66b7-274b-91de-5ea6-d76de818b0c3">
+      <Execution id="dce25051-a1f9-4c1d-9768-4de690f4286d" />
+      <TestMethod codeBase="C:\Users\Nandan\Downloads\restful-api-dotnet-automation-remixed\tests\ZenQA.ApiTests\bin\Debug\net9.0\ZenQA.ApiTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="ZenQA.Api.Specs.Objects_Get_Specs" name="invalid_id_should_yield_404" />
+    </UnitTest>
+    <UnitTest name="list_endpoint_should_be_up" storage="c:\users\nandan\downloads\restful-api-dotnet-automation-remixed\tests\zenqa.apitests\bin\debug\net9.0\zenqa.apitests.dll" id="9713422a-f8f4-683c-02ef-01dde6014230">
+      <Execution id="714099df-3886-46f5-9910-6ae028ce92eb" />
+      <TestMethod codeBase="C:\Users\Nandan\Downloads\restful-api-dotnet-automation-remixed\tests\ZenQA.ApiTests\bin\Debug\net9.0\ZenQA.ApiTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="ZenQA.Api.Smoke.Sanity_Get_Objects" name="list_endpoint_should_be_up" />
+    </UnitTest>
+    <UnitTest name="should_create_with_name_and_data" storage="c:\users\nandan\downloads\restful-api-dotnet-automation-remixed\tests\zenqa.apitests\bin\debug\net9.0\zenqa.apitests.dll" id="61f13bce-0a57-2506-84e2-c269e970cb8f">
+      <Execution id="c71b9903-eda1-4554-a7d1-f2b376d50e8f" />
+      <TestMethod codeBase="C:\Users\Nandan\Downloads\restful-api-dotnet-automation-remixed\tests\ZenQA.ApiTests\bin\Debug\net9.0\ZenQA.ApiTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="ZenQA.Api.Specs.Objects_Create_Specs" name="should_create_with_name_and_data" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="6debc7d7-10e9-03ca-1b6e-1a7020c585fe" executionId="ebf3d527-10c1-4840-8c89-82a6d361f61e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="803e3e98-02fc-ed1b-6bcf-5c6759d50b7f" executionId="7888cc55-ec28-459a-abd9-30fa95c3de1e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="84825091-e3d6-1a29-167b-1c992fbed263" executionId="7104afa8-17df-4e0e-ae13-772fb7049006" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c4c8d33e-9843-9051-6168-9a6a32ff48fa" executionId="b7163180-100b-4d82-963c-96e4e16208b2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c3561d48-c92e-c13b-15bf-db64302c3d76" executionId="00145eac-a66b-4e11-a3d9-86fa2acfea64" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="27747695-4f81-02aa-f115-a748a3e7e074" executionId="06007dfa-24b4-4128-b782-b670ff1203dc" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9a8f8e9c-ba74-15d6-5990-8adf1f250700" executionId="b8b1e53a-a49f-4a12-8f6f-d94902f99969" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4c5d66b7-274b-91de-5ea6-d76de818b0c3" executionId="dce25051-a1f9-4c1d-9768-4de690f4286d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="61f13bce-0a57-2506-84e2-c269e970cb8f" executionId="c71b9903-eda1-4554-a7d1-f2b376d50e8f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9713422a-f8f4-683c-02ef-01dde6014230" executionId="714099df-3886-46f5-9910-6ae028ce92eb" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="10" executed="10" passed="10" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>NUnit Adapter 4.6.0.0: Test execution started&#xD;
+Running all tests in C:\Users\Nandan\Downloads\restful-api-dotnet-automation-remixed\tests\ZenQA.ApiTests\bin\Debug\net9.0\ZenQA.ApiTests.dll&#xD;
+   NUnit3TestExecutor discovered 10 of 10 NUnit test cases using Current Discovery mode, Non-Explicit run&#xD;
+NUnit Adapter 4.6.0.0: Test execution complete&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>

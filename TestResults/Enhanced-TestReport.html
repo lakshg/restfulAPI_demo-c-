@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZenQA API Test Results - Enhanced Report</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 300;
+        }
+        
+        .header .subtitle {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            padding: 30px;
+            background: #f8f9fa;
+        }
+        
+        .stat-card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease;
+        }
+        
+        .stat-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .stat-number {
+            font-size: 3em;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .stat-label {
+            color: #666;
+            text-transform: uppercase;
+            font-size: 0.9em;
+            letter-spacing: 1px;
+        }
+        
+        .passed { color: #27ae60; }
+        .failed { color: #e74c3c; }
+        .skipped { color: #f39c12; }
+        .total { color: #3498db; }
+        
+        .test-details {
+            padding: 30px;
+        }
+        
+        .test-category {
+            margin-bottom: 30px;
+        }
+        
+        .category-header {
+            background: #34495e;
+            color: white;
+            padding: 15px 20px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            font-weight: 600;
+            font-size: 1.1em;
+        }
+        
+        .test-item {
+            background: #fff;
+            border: 1px solid #e1e8ed;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: all 0.3s ease;
+        }
+        
+        .test-item:hover {
+            background: #f8f9fa;
+            border-color: #3498db;
+        }
+        
+        .test-name {
+            font-weight: 500;
+            color: #2c3e50;
+        }
+        
+        .test-status {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .status-badge {
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.8em;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+        
+        .status-passed {
+            background: #d4edda;
+            color: #155724;
+        }
+        
+        .status-failed {
+            background: #f8d7da;
+            color: #721c24;
+        }
+        
+        .duration {
+            color: #666;
+            font-size: 0.9em;
+        }
+        
+        .progress-bar {
+            width: 100%;
+            height: 8px;
+            background: #ecf0f1;
+            border-radius: 4px;
+            margin: 20px 0;
+            overflow: hidden;
+        }
+        
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #27ae60, #2ecc71);
+            border-radius: 4px;
+            transition: width 0.5s ease;
+        }
+        
+        .timestamp {
+            text-align: center;
+            color: #666;
+            font-style: italic;
+            padding: 20px;
+            border-top: 1px solid #e1e8ed;
+        }
+        
+        .icon {
+            font-size: 1.2em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🚀 ZenQA API Test Results</h1>
+            <div class="subtitle">RestSharp API Automation Test Suite</div>
+        </div>
+        
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-number total">10</div>
+                <div class="stat-label">Total Tests</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number passed">10</div>
+                <div class="stat-label">Passed</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number failed">0</div>
+                <div class="stat-label">Failed</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number passed">100%</div>
+                <div class="stat-label">Success Rate</div>
+            </div>
+        </div>
+        
+        <div class="progress-bar">
+            <div class="progress-fill" style="width: 100%;"></div>
+        </div>
+        
+        <div class="test-details">
+            <div class="test-category">
+                <div class="category-header">🔍 Smoke Tests</div>
+                <div class="test-item">
+                    <div class="test-name">list_endpoint_should_be_up</div>
+                    <div class="test-status">
+                        <span class="duration">749ms</span>
+                        <span class="status-badge status-passed">✓ Passed</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="test-category">
+                <div class="category-header">📝 Create Operation Tests</div>
+                <div class="test-item">
+                    <div class="test-name">should_create_with_name_and_data</div>
+                    <div class="test-status">
+                        <span class="duration">627ms</span>
+                        <span class="status-badge status-passed">✓ Passed</span>
+                    </div>
+                </div>
+                <div class="test-item">
+                    <div class="test-name">should_accept_empty_body_with_200</div>
+                    <div class="test-status">
+                        <span class="duration">663ms</span>
+                        <span class="status-badge status-passed">✓ Passed</span>
+                    </div>
+                </div>
+                <div class="test-item">
+                    <div class="test-name">should_accept_when_missing_name_field</div>
+                    <div class="test-status">
+                        <span class="duration">697ms</span>
+                        <span class="status-badge status-passed">✓ Passed</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="test-category">
+                <div class="category-header">🗑️ Delete Operation Tests</div>
+                <div class="test-item">
+                    <div class="test-name">delete_then_get_should_fail_with_404</div>
+                    <div class="test-status">
+                        <span class="duration">1s 426ms</span>
+                        <span class="status-badge status-passed">✓ Passed</span>
+                    </div>
+                </div>
+                <div class="test-item">
+                    <div class="test-name">deleting_nonexistent_should_be_404</div>
+                    <div class="test-status">
+                        <span class="duration">585ms</span>
+                        <span class="status-badge status-passed">✓ Passed</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="test-category">
+                <div class="category-header">📖 Get Operation Tests</div>
+                <div class="test-item">
+                    <div class="test-name">invalid_id_should_yield_404</div>
+                    <div class="test-status">
+                        <span class="duration">646ms</span>
+                        <span class="status-badge status-passed">✓ Passed</span>
+                    </div>
+                </div>
+                <div class="test-item">
+                    <div class="test-name">list_should_return_some_items</div>
+                    <div class="test-status">
+                        <span class="duration">741ms</span>
+                        <span class="status-badge status-passed">✓ Passed</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="test-category">
+                <div class="category-header">🔄 Update Operation Tests</div>
+                <div class="test-item">
+                    <div class="test-name">full_put_should_replace_fields</div>
+                    <div class="test-status">
+                        <span class="duration">1s 92ms</span>
+                        <span class="status-badge status-passed">✓ Passed</span>
+                    </div>
+                </div>
+                <div class="test-item">
+                    <div class="test-name">empty_patch_returns_404</div>
+                    <div class="test-status">
+                        <span class="duration">1s 47ms</span>
+                        <span class="status-badge status-passed">✓ Passed</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="timestamp">
+            📅 Report generated on: October 6, 2025 | 🕒 Total execution time: ~10.7 seconds
+            <br><br>
+            🔧 Framework: .NET 9.0 | 🧪 Test Runner: NUnit 4.2.2 | 🌐 API: api.restful-api.dev
+        </div>
+    </div>
+</body>
+</html>
